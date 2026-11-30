@@ -13,10 +13,12 @@ Build/
 *.suo
 .idea/
 .vscode/
+*.DotSettings.user
 
 # Local configs
 Windows/
 Config/BroadcastDeviceProviderRegistry.json
+Plugins/MCPUnreal/
 AGENTS.md
 GEMINI.md
 .agents/
