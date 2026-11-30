@@ -18,13 +18,6 @@ Build/
 # Local configs
 Windows/
 Config/BroadcastDeviceProviderRegistry.json
-Plugins/MCPUnreal/
-AGENTS.md
-GEMINI.md
-.agents/
-graphify-out/
-.context/
-scripts/
 __pycache__/
 *.pyc
 
