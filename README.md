@@ -126,4 +126,4 @@ ThreadTales/
 
 ## License
 
-All rights reserved. Developed for **ThreadTales**.
+All rights reserved © 2026 ThreadTales Team. Shared publicly for technical portfolio and code review.
